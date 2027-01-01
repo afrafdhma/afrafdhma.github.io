@@ -1,25 +1,27 @@
 <!DOCTYPE html>
-<html lang="en" translate="no" data-theme="dark">
+<html lang="id" translate="no" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google" content="notranslate">
-    <meta http-equiv="Content-Language" content="en">
-    <title>Afra Fadhma Dinata — Software Engineer</title>
-    <meta name="google-site-verification" content="BfAuLPua574Pd_IkVCcLT6TlE_LE-WL2NGDSNPd6D58" />
+    <meta http-equiv="Content-Language" content="id">
+    <title>Afra Fadhma Dinata — Software &amp; IoT Engineer</title>
+    <meta name="google-site-verification" content="BfAuLPua574Pd_IkVCcLT6TlE_LE-WL2NGDSNPd6D58">
     <link rel="icon" type="image/png" sizes="32x32" href="./foto/A.png">
     <link rel="icon" type="image/png" sizes="16x16" href="./foto/A.png">
     <link rel="shortcut icon" href="./foto/A.png">
     <link rel="apple-touch-icon" href="./foto/A.png">
     <meta name="description"
-        content="Software engineer crafting colorful, high-performance, and scalable digital experiences.">
-    <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+        content="Mahasiswa Analitika Logistik Terapan di ITS Surabaya yang membangun sistem IoT, kecerdasan buatan, dan aplikasi web modern.">
+    <meta name="theme-color" content="#f6f4ee" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0b0d14" media="(prefers-color-scheme: dark)">
 
+    <!-- Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
     <!-- Devicon -->
@@ -35,386 +37,1236 @@
     <!-- Prevent FOUC -->
     <script>
         (function () {
-            var t = localStorage.getItem('theme');
-            if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+            var t = localStorage.getItem('theme') || 'light';
             document.documentElement.setAttribute('data-theme', t);
         })();
     </script>
-    <link rel="stylesheet" href="style.css?v=31">
+    <link rel="stylesheet" href="style.css?v=51">
 </head>
 
-<body>
-    <!-- PRELOADER -->
-    <div id="preloader" class="preloader">
-        <div class="preloader-text">
-            <span class="pl-word pl-afra">Afra</span>
-            <span class="pl-word pl-fadhma">Fadhma</span>
-            <span class="pl-word pl-dinata">Dinata</span>
-        </div>
-    </div>
+<body class="is-loading">
 
-    <!-- AURORA BACKGROUND -->
-    <div class="aurora-bg">
-        <div class="aurora-blob blob-1"></div>
-        <div class="aurora-blob blob-2"></div>
-        <div class="aurora-blob blob-3"></div>
-        <div class="aurora-blob blob-4"></div>
-    </div>
+    <!-- SHARED SVG GRADIENTS & FILTERS -->
+    <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+            <linearGradient id="botShell" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="65%" stop-color="#eef3ff" />
+                <stop offset="100%" stop-color="#d5e1ff" />
+            </linearGradient>
+            <linearGradient id="botAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3b63ff" />
+                <stop offset="100%" stop-color="#1e3ad8" />
+            </linearGradient>
+            <linearGradient id="botCoral" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ff6b4a" />
+                <stop offset="100%" stop-color="#ff2e63" />
+            </linearGradient>
+            <linearGradient id="botVisor" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0f172a" />
+                <stop offset="60%" stop-color="#0b2434" />
+                <stop offset="100%" stop-color="#06121c" />
+            </linearGradient>
+            <linearGradient id="botCore" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#c8ff2e" />
+                <stop offset="50%" stop-color="#22d3ee" />
+                <stop offset="100%" stop-color="#3b63ff" />
+            </linearGradient>
+            <linearGradient id="botFlame" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="35%" stop-color="#ffe047" />
+                <stop offset="75%" stop-color="#ff542e" />
+                <stop offset="100%" stop-color="#ff2e88" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="pcbTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0ea5a4" />
+                <stop offset="100%" stop-color="#0b6e78" />
+            </linearGradient>
+            <linearGradient id="pcbBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2e67ff" />
+                <stop offset="100%" stop-color="#193cb8" />
+            </linearGradient>
+            <linearGradient id="metalSilv" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f8fafc" />
+                <stop offset="50%" stop-color="#cbd5e1" />
+                <stop offset="100%" stop-color="#94a3b8" />
+            </linearGradient>
+            <linearGradient id="ledGlass" x1="20%" y1="0%" x2="80%" y2="100%">
+                <stop offset="0%" stop-color="#ff85a1" />
+                <stop offset="55%" stop-color="#ff2e63" />
+                <stop offset="100%" stop-color="#9d174d" />
+            </linearGradient>
+            <linearGradient id="servoBody" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#38bdf8" />
+                <stop offset="50%" stop-color="#2563eb" />
+                <stop offset="100%" stop-color="#1d4ed8" />
+            </linearGradient>
+            <radialGradient id="ledHalo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ff2e88" stop-opacity="0.9" />
+                <stop offset="55%" stop-color="#ff542e" stop-opacity="0.4" />
+                <stop offset="100%" stop-color="#ffc533" stop-opacity="0" />
+            </radialGradient>
+        </defs>
+    </svg>
 
-    <!-- GRID OVERLAY -->
-    <div class="grid-overlay"></div>
+    <!-- SCROLL PROGRESS -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-    <!-- MAIN CONTENT (Hidden until preloader finishes) -->
-    <main id="main-content" style="opacity: 0; visibility: hidden;">
+    <!-- CUSTOM MAGNETIC CURSOR -->
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
 
-        <!-- NAV -->
-        <div class="nav-wrapper">
-            <nav class="nav" id="navbar">
-                <a href="#" class="nav-brand">Afra.</a>
-                <div class="nav-links" id="navMenu">
-                    <a href="#about" class="nav-link" data-section="about">About</a>
-                    <a href="#work" class="nav-link" data-section="work">Work</a>
-                    <a href="#stack" class="nav-link" data-section="stack">Stack</a>
-                    <a href="#contact" class="nav-link" data-section="contact">Contact</a>
-                </div>
-                <div class="nav-actions">
-                    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
-                        <svg class="theme-icon icon-dark" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
-                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-                        </svg>
-                        <svg class="theme-icon icon-light" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
-                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="4" />
-                            <path d="M12 2v2" />
-                            <path d="M12 20v2" />
-                            <path d="m4.93 4.93 1.41 1.41" />
-                            <path d="m17.66 17.66 1.41 1.41" />
-                            <path d="M2 12h2" />
-                            <path d="M20 12h2" />
-                            <path d="m6.34 17.66-1.41 1.41" />
-                            <path d="m19.07 4.93-1.41 1.41" />
-                        </svg>
-                    </button>
-                    <button class="menu-btn" id="menuToggle" aria-label="Toggle menu">
-                        <span></span><span></span>
-                    </button>
-                </div>
-            </nav>
-        </div>
-
-        <!-- MOBILE MENU -->
-        <div class="mobile-overlay" id="mobileOverlay">
-            <div class="mobile-menu-inner">
-                <a href="#about" class="mobile-link">About</a>
-                <a href="#work" class="mobile-link">Work</a>
-                <a href="#stack" class="mobile-link">Stack</a>
-                <a href="#contact" class="mobile-link">Contact</a>
+    <!-- CINEMATIC ROBOT PRELOADER (TANPA PROGRESS BAR) -->
+    <div id="preloader" class="preloader" aria-hidden="true">
+        <div class="pl-curtain pl-curtain-2"></div>
+        <div class="pl-curtain pl-curtain-1"></div>
+        <div class="pl-stage">
+            <div class="pl-radar">
+                <span class="pl-ring r1"></span>
+                <span class="pl-ring r2"></span>
+                <span class="pl-ring r3"></span>
             </div>
+            <div class="pl-sparks" aria-hidden="true">
+                <i class="sp sp-1"></i>
+                <i class="sp sp-2"></i>
+                <i class="sp sp-3"></i>
+                <i class="sp sp-4"></i>
+                <i class="sp sp-5"></i>
+                <i class="sp sp-6"></i>
+            </div>
+            <div class="pl-bot-wrap">
+                <svg class="bot bot-v2 pl-bot-svg" viewBox="0 0 260 300" aria-hidden="true">
+                    <ellipse class="bot-shadow" cx="130" cy="284" rx="58" ry="8" />
+                    <g class="bot-float">
+                        <!-- Thruster Flame -->
+                        <g class="bot-flame">
+                            <path d="M112 240 Q130 292 148 240 Z" fill="url(#botFlame)" />
+                            <path d="M120 240 Q130 272 140 240 Z" fill="#ffffff" opacity="0.85" />
+                        </g>
+                        <!-- Antenna & Signal Waves -->
+                        <g class="bot-antenna">
+                            <path class="bot-signal s1" d="M106 24 Q130 6 154 24" />
+                            <path class="bot-signal s2" d="M94 14 Q130 -10 166 14" />
+                            <line class="bot-stroke" x1="130" y1="54" x2="130" y2="28" />
+                            <circle class="bot-tip" cx="130" cy="23" r="8" />
+                        </g>
+                        <!-- Left Arm -->
+                        <g class="bot-arm-left">
+                            <path class="bot-arm-path" d="M74 166 Q44 186 48 214" />
+                            <circle class="bot-joint" cx="72" cy="166" r="10" />
+                            <circle class="bot-hand" cx="48" cy="218" r="11" />
+                        </g>
+                        <!-- Right Waving Arm -->
+                        <g class="bot-arm-right">
+                            <path class="bot-arm-path" d="M186 166 Q216 146 208 106" />
+                            <circle class="bot-joint" cx="188" cy="166" r="10" />
+                            <circle class="bot-hand" cx="207" cy="100" r="12" />
+                            <path class="bot-wave-arc" d="M224 88 Q236 102 224 116" />
+                            <path class="bot-wave-arc w2" d="M235 80 Q250 102 235 124" />
+                        </g>
+                        <!-- Hover Thruster Base -->
+                        <path class="bot-thruster" d="M98 228 L162 228 L150 245 L110 245 Z" />
+                        <rect class="bot-accent-fill" x="108" y="220" width="44" height="12" rx="6" />
+                        <!-- Torso -->
+                        <rect class="bot-body" x="72" y="148" width="116" height="78" rx="30" />
+                        <path class="bot-highlight" d="M88 158 H128" />
+                        <!-- Chest Core Reactor -->
+                        <rect class="bot-core-housing" x="100" y="166" width="60" height="42" rx="12" />
+                        <g class="bot-core-spin">
+                            <circle cx="130" cy="187" r="14" fill="none" stroke="url(#botCore)" stroke-width="3.5"
+                                stroke-dasharray="16 8" />
+                        </g>
+                        <circle class="bot-core-orb" cx="130" cy="187" r="7.5" fill="url(#botCore)" />
+                        <!-- Neck -->
+                        <rect class="bot-neck" x="112" y="136" width="36" height="16" rx="6" />
+                        <!-- Head Group -->
+                        <g class="bot-head">
+                            <!-- Ear Pods -->
+                            <rect class="bot-ear" x="52" y="76" width="18" height="42" rx="9" />
+                            <rect class="bot-ear" x="190" y="76" width="18" height="42" rx="9" />
+                            <circle class="bot-ear-led" cx="61" cy="97" r="4" />
+                            <circle class="bot-ear-led" cx="199" cy="97" r="4" />
+                            <!-- Helmet -->
+                            <rect class="bot-body" x="66" y="48" width="128" height="94" rx="36" />
+                            <path class="bot-highlight" d="M90 58 H148" />
+                            <!-- Visor -->
+                            <rect class="bot-visor" x="80" y="64" width="100" height="62" rx="22" />
+                            <path class="bot-visor-glare" d="M94 72 H122" />
+                            <!-- Face / Eyes -->
+                            <g class="bot-face">
+                                <g class="bot-eyes">
+                                    <ellipse class="eye-l" cx="108" cy="93" rx="10" ry="12" />
+                                    <ellipse class="eye-r" cx="152" cy="93" rx="10" ry="12" />
+                                    <circle class="eye-glint" cx="111" cy="88" r="3" />
+                                    <circle class="eye-glint" cx="155" cy="88" r="3" />
+                                </g>
+                                <path class="bot-mouth" d="M120 112 Q130 120 140 112" />
+                                <ellipse class="bot-cheek" cx="94" cy="106" rx="5.5" ry="3" />
+                                <ellipse class="bot-cheek" cx="166" cy="106" rx="5.5" ry="3" />
+                            </g>
+                        </g>
+                    </g>
+                </svg>
+            </div>
+            <div class="pl-name" aria-label="Afra Fadhma Dinata">
+                <span class="pl-word">Afra</span>
+                <span class="pl-word pl-word-accent">Fadhma</span>
+                <span class="pl-word">Dinata</span>
+            </div>
+            <p class="pl-status">SYSTEM BOOT &bull; ONLINE</p>
         </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="nav-wrapper">
+        <nav class="nav" id="navbar" aria-label="Navigasi utama">
+            <a href="#hero" class="nav-brand">
+                <span class="nav-mini-bot" aria-hidden="true">
+                    <svg class="bot bot-v2" viewBox="48 12 164 136">
+                        <line class="bot-stroke" x1="130" y1="54" x2="130" y2="28" />
+                        <circle class="bot-tip" cx="130" cy="23" r="8" />
+                        <g class="bot-head">
+                            <rect class="bot-ear" x="52" y="76" width="18" height="42" rx="9" />
+                            <rect class="bot-ear" x="190" y="76" width="18" height="42" rx="9" />
+                            <rect class="bot-body" x="66" y="48" width="128" height="94" rx="36" />
+                            <rect class="bot-visor" x="80" y="64" width="100" height="62" rx="22" />
+                            <g class="bot-face">
+                                <g class="bot-eyes">
+                                    <ellipse class="eye-l" cx="108" cy="93" rx="10" ry="12" />
+                                    <ellipse class="eye-r" cx="152" cy="93" rx="10" ry="12" />
+                                </g>
+                                <path class="bot-mouth" d="M120 112 Q130 120 140 112" />
+                            </g>
+                        </g>
+                    </svg>
+                </span>
+                <span class="brand-text">Afra<span class="brand-dot">.</span></span>
+            </a>
+
+            <div class="nav-now" aria-live="polite">
+                <small id="navNum">01</small>
+                <span id="navName">Beranda</span>
+            </div>
+
+            <div class="nav-links" id="navMenu">
+                <a href="#about" class="nav-link" data-section="about">Tentang</a>
+                <a href="#lab" class="nav-link" data-section="lab">Lab IoT</a>
+                <a href="#work" class="nav-link" data-section="work">Proyek</a>
+                <a href="#stack" class="nav-link" data-section="stack">Stack</a>
+                <a href="#contact" class="nav-link" data-section="contact">Kontak</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="palette-open" id="paletteOpen" type="button" aria-label="Buka pencarian cepat">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.3-4.3"></path>
+                    </svg>
+                    <kbd>Ctrl K</kbd>
+                </button>
+                <button class="theme-btn" id="themeToggle" type="button" aria-label="Ganti tema warna">
+                    <svg class="theme-icon icon-dark" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                    <svg class="theme-icon icon-light" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2"></path>
+                        <path d="M12 20v2"></path>
+                        <path d="m4.93 4.93 1.41 1.41"></path>
+                        <path d="m17.66 17.66 1.41 1.41"></path>
+                        <path d="M2 12h2"></path>
+                        <path d="M20 12h2"></path>
+                        <path d="m6.34 17.66-1.41 1.41"></path>
+                        <path d="m19.07 4.93-1.41 1.41"></path>
+                    </svg>
+                </button>
+                <button class="menu-btn" id="menuToggle" type="button" aria-label="Buka menu navigasi"
+                    aria-expanded="false">
+                    <b>Menu</b>
+                    <i><span></span><span></span></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- COLORFUL FULLSCREEN MENU OVERLAY -->
+    <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
+        <div class="mobile-deco deco-a" aria-hidden="true"></div>
+        <div class="mobile-deco deco-b" aria-hidden="true"></div>
+        <div class="mobile-menu-inner">
+            <a href="#hero" class="mobile-link"><span>01</span>Beranda</a>
+            <a href="#about" class="mobile-link"><span>02</span>Tentang</a>
+            <a href="#lab" class="mobile-link"><span>03</span>Lab Komponen IoT</a>
+            <a href="#work" class="mobile-link"><span>04</span>Proyek</a>
+            <a href="#stack" class="mobile-link"><span>05</span>Teknologi</a>
+            <a href="#contact" class="mobile-link"><span>06</span>Kontak</a>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
 
         <!-- HERO -->
         <section class="hero" id="hero">
-            <canvas id="hero-canvas"></canvas>
-            <div class="hero-inner">
-                <h1 class="hero-heading">
-                    Afra <span class="colorful-text">Fadhma</span><br>
-                    Dinata<span class="colorful-text">.</span>
-                </h1>
-                <div class="hero-cta">
-                    <a href="#work" class="btn-primary">View Projects</a>
-                    <a href="#contact" class="btn-outline">Let's Talk</a>
+            <div class="hero-bg-grid" aria-hidden="true"></div>
+            <div class="hero-float-shape shape-1" data-parallax-speed="-0.12" data-mouse-depth="28" aria-hidden="true">
+            </div>
+            <div class="hero-float-shape shape-2" data-parallax-speed="0.16" data-mouse-depth="-36" aria-hidden="true">
+            </div>
+            <div class="hero-float-shape shape-3" data-parallax-speed="-0.08" data-mouse-depth="20" aria-hidden="true">
+            </div>
+
+            <div class="hero-grid">
+                <div class="hero-inner" data-parallax-speed="0.06">
+                    <h1 class="hero-heading" aria-label="Afra Fadhma Dinata">
+                        Afra Fadhma<br>
+                        Dinata<span class="heading-period">.</span>
+                    </h1>
+
+                    <p class="hero-sub">
+                        Mahasiswa <strong>Analitika Logistik Terapan ITS</strong> yang merancang sistem
+                        <span class="hl hl-blue">IoT</span>,
+                        <span class="hl hl-coral">AI</span>, dan
+                        <span class="hl hl-mint">Web Modern</span> yang cepat &amp; ekspresif.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#work" class="btn-primary magnetic">
+                            <span>Lihat Proyek</span>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                        <a href="#lab" class="btn-lime magnetic">
+                            <span>Coba Lab IoT</span>
+                        </a>
+                        <a href="#contact" class="btn-outline magnetic">Hubungi Saya</a>
+                    </div>
+
+                    <div class="hero-terminal" aria-label="Terminal status">
+                        <div class="term-dots" aria-hidden="true">
+                            <i></i><i></i><i></i>
+                        </div>
+                        <span class="terminal-prompt">~/afra $</span>
+                        <span class="terminal-text" id="typingText"></span>
+                        <span class="terminal-cursor" aria-hidden="true"></span>
+                    </div>
                 </div>
-                <div class="hero-terminal">
-                    <span class="terminal-prompt">$</span>
-                    <span class="terminal-text" id="typingText"></span>
-                    <span class="terminal-cursor">|</span>
+
+                <!-- INTERACTIVE HERO ROBOT STAGE -->
+                <div class="hero-bot-stage" data-parallax-speed="-0.08">
+                    <div class="stage-aura" aria-hidden="true"></div>
+                    <div class="stage-ring ring-outer" aria-hidden="true"></div>
+                    <div class="stage-ring ring-inner" aria-hidden="true"></div>
+
+                    <!-- Floating Parallax Tech Stickers -->
+                    <span class="orbit-chip chip-1" data-mouse-depth="42">IoT</span>
+                    <span class="orbit-chip chip-2" data-mouse-depth="-34">AI</span>
+                    <span class="orbit-chip chip-3" data-mouse-depth="26">STM32</span>
+                    <span class="orbit-chip chip-4" data-mouse-depth="-28">WEB</span>
+
+                    <div class="bot-bubble-wrap">
+                        <p id="botSay" class="bot-bubble" aria-live="polite">Hai! Klik aku untuk mode rahasia ⚡</p>
+                    </div>
+
+                    <button type="button" id="botBtn" class="hero-bot-btn" data-mood="normal"
+                        aria-label="Interaksi dengan robot Afra">
+                        <svg class="bot bot-v2 hero-bot-svg" viewBox="0 0 260 300" aria-hidden="true">
+                            <ellipse class="bot-shadow" cx="130" cy="284" rx="58" ry="8" />
+                            <g class="bot-float">
+                                <g class="bot-flame">
+                                    <path d="M112 240 Q130 292 148 240 Z" fill="url(#botFlame)" />
+                                    <path d="M120 240 Q130 272 140 240 Z" fill="#ffffff" opacity="0.85" />
+                                </g>
+                                <g class="bot-antenna">
+                                    <path class="bot-signal s1" d="M106 24 Q130 6 154 24" />
+                                    <path class="bot-signal s2" d="M94 14 Q130 -10 166 14" />
+                                    <line class="bot-stroke" x1="130" y1="54" x2="130" y2="28" />
+                                    <circle class="bot-tip" cx="130" cy="23" r="8" />
+                                </g>
+                                <g class="bot-arm-left">
+                                    <path class="bot-arm-path" d="M74 166 Q44 186 48 214" />
+                                    <circle class="bot-joint" cx="72" cy="166" r="10" />
+                                    <circle class="bot-hand" cx="48" cy="218" r="11" />
+                                </g>
+                                <g class="bot-arm-right">
+                                    <path class="bot-arm-path" d="M186 166 Q216 146 208 106" />
+                                    <circle class="bot-joint" cx="188" cy="166" r="10" />
+                                    <circle class="bot-hand" cx="207" cy="100" r="12" />
+                                    <path class="bot-wave-arc" d="M224 88 Q236 102 224 116" />
+                                    <path class="bot-wave-arc w2" d="M235 80 Q250 102 235 124" />
+                                </g>
+                                <path class="bot-thruster" d="M98 228 L162 228 L150 245 L110 245 Z" />
+                                <rect class="bot-accent-fill" x="108" y="220" width="44" height="12" rx="6" />
+                                <rect class="bot-body" x="72" y="148" width="116" height="78" rx="30" />
+                                <path class="bot-highlight" d="M88 158 H128" />
+                                <rect class="bot-core-housing" x="100" y="166" width="60" height="42" rx="12" />
+                                <g class="bot-core-spin">
+                                    <circle cx="130" cy="187" r="14" fill="none" stroke="url(#botCore)"
+                                        stroke-width="3.5" stroke-dasharray="16 8" />
+                                </g>
+                                <circle class="bot-core-orb" cx="130" cy="187" r="7.5" fill="url(#botCore)" />
+                                <rect class="bot-neck" x="112" y="136" width="36" height="16" rx="6" />
+                                <g class="bot-head">
+                                    <rect class="bot-ear" x="52" y="76" width="18" height="42" rx="9" />
+                                    <rect class="bot-ear" x="190" y="76" width="18" height="42" rx="9" />
+                                    <circle class="bot-ear-led" cx="61" cy="97" r="4" />
+                                    <circle class="bot-ear-led" cx="199" cy="97" r="4" />
+                                    <rect class="bot-body" x="66" y="48" width="128" height="94" rx="36" />
+                                    <path class="bot-highlight" d="M90 58 H148" />
+                                    <rect class="bot-visor" x="80" y="64" width="100" height="62" rx="22" />
+                                    <path class="bot-visor-glare" d="M94 72 H122" />
+                                    <g class="bot-face">
+                                        <!-- Normal Eyes -->
+                                        <g class="bot-eyes mode-normal">
+                                            <ellipse class="eye-l" cx="108" cy="93" rx="10" ry="12" />
+                                            <ellipse class="eye-r" cx="152" cy="93" rx="10" ry="12" />
+                                            <circle class="eye-glint" cx="111" cy="88" r="3" />
+                                            <circle class="eye-glint" cx="155" cy="88" r="3" />
+                                        </g>
+                                        <!-- Happy Eyes (^ ^) -->
+                                        <g class="bot-eyes mode-happy">
+                                            <path d="M97 96 Q108 82 119 96" fill="none" stroke-width="5"
+                                                stroke-linecap="round" />
+                                            <path d="M141 96 Q152 82 163 96" fill="none" stroke-width="5"
+                                                stroke-linecap="round" />
+                                        </g>
+                                        <!-- Star / Boost Eyes -->
+                                        <g class="bot-eyes mode-boost">
+                                            <polygon points="108,80 112,89 121,93 112,97 108,106 104,97 95,93 104,89" />
+                                            <polygon
+                                                points="152,80 156,89 165,93 156,97 152,106 148,97 139,93 148,89" />
+                                        </g>
+                                        <!-- Scanner Visor -->
+                                        <g class="bot-eyes mode-scan">
+                                            <rect x="92" y="90" width="76" height="6" rx="3" />
+                                        </g>
+                                        <path class="bot-mouth" d="M120 112 Q130 120 140 112" />
+                                        <ellipse class="bot-cheek" cx="94" cy="106" rx="5.5" ry="3" />
+                                        <ellipse class="bot-cheek" cx="166" cy="106" rx="5.5" ry="3" />
+                                    </g>
+                                </g>
+                            </g>
+                        </svg>
+                    </button>
+                    <span class="bot-hint" id="botMoodTag">MODE: STANDBY &bull; KLIK ROBOT</span>
                 </div>
             </div>
-            <!-- Floating Elements in Hero -->
-            <div class="float-el hero-shape-1">
-                <svg viewBox="0 0 100 100" fill="none">
-                    <circle cx="50" cy="50" r="40" stroke="url(#grad1)" stroke-width="8" stroke-dasharray="10 20" />
-                </svg>
-            </div>
-            <div class="float-el hero-shape-2">
-                <svg viewBox="0 0 100 100" fill="none">
-                    <rect x="20" y="20" width="60" height="60" rx="15" stroke="url(#grad2)" stroke-width="6"
-                        transform="rotate(45 50 50)" />
-                </svg>
-            </div>
-            <!-- SVG Gradients -->
-            <svg style="width:0;height:0;position:absolute;" aria-hidden="true" focusable="false">
-                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#ff00cc" />
-                    <stop offset="100%" stop-color="#333399" />
-                </linearGradient>
-                <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#00f2fe" />
-                    <stop offset="100%" stop-color="#4facfe" />
-                </linearGradient>
-            </svg>
+
+            <a href="#about" class="scroll-cue" aria-label="Gulir ke bagian tentang">
+                <span class="scroll-cue-text">Scroll</span>
+                <span class="scroll-cue-line"></span>
+            </a>
         </section>
 
+        <!-- KINETIC PARALLAX RIBBON -->
+        <div class="band" aria-hidden="true">
+            <div class="band-row" data-drift="-0.32">
+                SOFTWARE ENGINEERING &nbsp;✦&nbsp; INTERNET OF THINGS &nbsp;✦&nbsp; ARTIFICIAL INTELLIGENCE
+                &nbsp;✦&nbsp; ROBOTICS &nbsp;✦&nbsp; SOFTWARE ENGINEERING &nbsp;✦&nbsp; INTERNET OF THINGS
+            </div>
+            <div class="band-row band-outline" data-drift="0.32">
+                APPLIED LOGISTICS ANALYTICS &nbsp;✦&nbsp; EMBEDDED SYSTEMS &nbsp;✦&nbsp; MODERN WEB &nbsp;✦&nbsp; ITS
+                SURABAYA &nbsp;✦&nbsp; APPLIED LOGISTICS ANALYTICS &nbsp;✦&nbsp; EMBEDDED SYSTEMS
+            </div>
+        </div>
+
         <!-- ABOUT -->
-        <section class="section" id="about">
+        <section class="section section-about" id="about">
             <div class="section-header reveal">
-                <span class="section-tag">01 // About</span>
-                <h2 class="section-title">Driven by curiosity & design.</h2>
+                <span class="section-pill pill-blue">02 / Tentang Saya</span>
+                <h2 class="section-title">Rasa ingin tahu bertemu presisi rekayasa.</h2>
             </div>
 
-            <div class="about-container reveal">
-                <div class="about-text-area">
-                    <h3 class="about-headline">I build systems that are fast, beautiful, and extremely reliable.</h3>
-                    <p class="about-desc">
-                        My journey in software engineering is fueled by a passion for creating interfaces that aren't
-                        just functional, but genuinely delightful to use. I believe that great code should be invisible,
-                        leaving only a flawless experience.
-                    </p>
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <div class="stat-num">10+</div>
-                            <div class="stat-label">Projects Shipped</div>
+            <div class="about-container">
+                <div class="about-text-area reveal">
+                    <h3 class="about-headline">Saya membangun sistem yang cepat, tangguh, dan berdampak nyata di
+                        lapangan.</h3>
+                    <p class="about-desc">Saya menghubungkan perangkat keras, analitik data, dan antarmuka web modern —
+                        mulai dari telemetri mikrokontroler hingga model prediksi AI dan dashboard interaktif yang
+                        responsif.</p>
+
+                    <div class="focus">
+                        <div class="focus-card tilt-card card-blue">
+                            <div class="focus-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect width="16" height="16" x="4" y="4" rx="2"></rect>
+                                    <rect width="6" height="6" x="9" y="9" rx="1"></rect>
+                                    <path d="M15 2v2"></path>
+                                    <path d="M15 20v2"></path>
+                                    <path d="M2 15h2"></path>
+                                    <path d="M2 9h2"></path>
+                                    <path d="M20 15h2"></path>
+                                    <path d="M20 9h2"></path>
+                                    <path d="M9 2v2"></path>
+                                    <path d="M9 20v2"></path>
+                                </svg>
+                            </div>
+                            <h4>Internet of Things</h4>
+                            <p>Sensor, aktuator, dan mikrokontroler yang memanen data dunia nyata.</p>
                         </div>
-                        <div class="stat-item">
-                            <div class="stat-num">2+</div>
-                            <div class="stat-label">Years of Experience</div>
+
+                        <div class="focus-card tilt-card card-coral">
+                            <div class="focus-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4Z">
+                                    </path>
+                                    <path d="M9 14h.01"></path>
+                                    <path d="M15 14h.01"></path>
+                                    <path d="M9 18h6"></path>
+                                </svg>
+                            </div>
+                            <h4>Artificial Intelligence</h4>
+                            <p>Model cerdas yang mengubah sinyal mentah menjadi keputusan presisi.</p>
+                        </div>
+
+                        <div class="focus-card tilt-card card-gold">
+                            <div class="focus-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 3v18h18"></path>
+                                    <path d="m19 9-5 5-4-4-3 3"></path>
+                                </svg>
+                            </div>
+                            <h4>Logistics Analytics</h4>
+                            <p>Optimasi rute, stok, dan aliran data agar operasional lebih efisien.</p>
+                        </div>
+                    </div>
+
+                    <div class="about-stats">
+                        <div class="stat-item tilt-card">
+                            <div class="stat-num" data-target="10" data-suffix="+">10+</div>
+                            <div class="stat-label">Proyek Selesai</div>
+                        </div>
+                        <div class="stat-item tilt-card">
+                            <div class="stat-num" data-target="2" data-suffix="+">2+</div>
+                            <div class="stat-label">Tahun Berkarya</div>
+                        </div>
+                        <div class="stat-item tilt-card">
+                            <div class="stat-num stat-text">ITS</div>
+                            <div class="stat-label">Surabaya, ID</div>
                         </div>
                     </div>
                 </div>
 
-                <div class="about-visual-area">
-                    <div class="image-wrapper">
-                        <!-- User's photo -->
-                        <img src="foto/profile.jpg" alt="Afra Fadhma Dinata" class="profile-img">
-                        <!-- Decorative elements -->
-                        <div class="deco deco-1"></div>
-                        <div class="deco deco-2"></div>
-                        <div class="deco deco-3">
-                            <i class="devicon-python-plain"></i>
+                <div class="about-visual-area reveal">
+                    <div class="profile-frame tilt-card" data-parallax-speed="0.06">
+                        <div class="profile-sticker sticker-tl" aria-hidden="true">⚡</div>
+                        <img src="foto/profile.jpg" alt="Afra Fadhma Dinata" class="profile-img" loading="lazy">
+                        <div class="profile-badge badge-top" aria-hidden="true">
+                            <span class="badge-dot"></span>
+                            <span>7.28° S, 112.79° E</span>
                         </div>
-                        <div class="deco deco-4">
-                            <i class="devicon-cplusplus-plain"></i>
-                        </div>
-                        <div class="deco deco-5">
-                            <i class="devicon-react-original"></i>
-                        </div>
-                        <div class="deco deco-6">
-                            <i class="devicon-javascript-plain"></i>
+                        <div class="profile-badge badge-bottom" aria-hidden="true">
+                            <span>IoT &bull; AI &bull; WEB</span>
                         </div>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE IOT WORKBENCH -->
+        <section class="section section-band band-lab" id="lab">
+            <div class="section-inner">
+                <div class="section-header reveal">
+                    <span class="section-pill pill-lime">03 / Interaktif Lab</span>
+                    <h2 class="section-title">Meja Komponen IoT</h2>
+                    <p class="section-subtitle">Klik tiap modul perangkat keras untuk menyalakan simulasi sirkuit,
+                        telemetri, dan sinyal langsung.</p>
+                </div>
+
+                <div class="lab-toolbar reveal">
+                    <button type="button" id="allBtn" class="btn-arcade magnetic" aria-pressed="false">
+                        <span class="pwr-led" aria-hidden="true"></span>
+                        <span id="allBtnText">Nyalakan Semua Modul</span>
+                    </button>
+                    <div class="lab-telemetry" aria-live="polite">
+                        <span class="tel-pill"><b id="powerCount">0/6</b> Aktif</span>
+                        <span class="tel-pill" id="powerStats">0.0V &bull; 0 mA</span>
+                    </div>
+                </div>
+
+                <div class="bench">
+                    <!-- 1. ARDUINO UNO -->
+                    <button type="button" class="part tilt-card reveal" aria-pressed="false" data-name="Arduino Uno R3"
+                        data-log="[MCU] ATmega328P clock=16MHz TX/RX_SYNC OK"
+                        data-say="Arduino Uno aktif! Mikrokontroler siap membaca semua sensor.">
+                        <span class="part-badge">MCU &bull; 16MHz</span>
+                        <div class="part-stage">
+                            <svg class="hw-svg hw-arduino" viewBox="0 0 240 170" aria-hidden="true">
+                                <!-- PCB Base -->
+                                <path d="M26 24 H198 L214 40 V132 L198 148 H26 Q18 148 18 140 V32 Q18 24 26 24 Z"
+                                    fill="url(#pcbTeal)" stroke="#11181c" stroke-width="3.5" />
+                                <!-- Gold Circuit Traces -->
+                                <g class="pcb-traces" fill="none" stroke="#5eead4" stroke-width="2" opacity="0.45">
+                                    <path d="M72 48 V70 H102" />
+                                    <path d="M120 48 V64 H136" />
+                                    <path d="M168 48 V72 H156" />
+                                    <path d="M98 122 V108 H115" />
+                                    <path d="M150 122 V108 H172" />
+                                </g>
+                                <!-- Animated Data Pulses -->
+                                <g class="fx trace-flow" fill="none" stroke="#c8ff2e" stroke-width="2.5"
+                                    stroke-dasharray="8 16">
+                                    <path d="M72 48 V70 H102" />
+                                    <path d="M168 48 V72 H156" />
+                                    <path d="M150 122 V108 H172" />
+                                </g>
+                                <!-- USB-B Metal Port -->
+                                <rect x="6" y="42" width="44" height="34" rx="4" fill="url(#metalSilv)" stroke="#11181c"
+                                    stroke-width="3" />
+                                <rect x="14" y="49" width="26" height="20" rx="2" fill="#94a3b8" opacity="0.45" />
+                                <!-- DC Barrel Jack -->
+                                <rect x="8" y="102" width="38" height="28" rx="4" fill="#1e293b" stroke="#11181c"
+                                    stroke-width="3" />
+                                <rect x="14" y="110" width="20" height="12" rx="2" fill="#334155" />
+                                <!-- Top Pin Headers -->
+                                <rect x="64" y="28" width="122" height="12" rx="2" fill="#11181c" />
+                                <g fill="#fbbf24">
+                                    <rect x="70" y="31" width="4" height="6" />
+                                    <rect x="79" y="31" width="4" height="6" />
+                                    <rect x="88" y="31" width="4" height="6" />
+                                    <rect x="97" y="31" width="4" height="6" />
+                                    <rect x="106" y="31" width="4" height="6" />
+                                    <rect x="115" y="31" width="4" height="6" />
+                                    <rect x="128" y="31" width="4" height="6" />
+                                    <rect x="137" y="31" width="4" height="6" />
+                                    <rect x="146" y="31" width="4" height="6" />
+                                    <rect x="155" y="31" width="4" height="6" />
+                                    <rect x="164" y="31" width="4" height="6" />
+                                    <rect x="173" y="31" width="4" height="6" />
+                                </g>
+                                <!-- Bottom Pin Headers -->
+                                <rect x="82" y="132" width="104" height="12" rx="2" fill="#11181c" />
+                                <g fill="#fbbf24">
+                                    <rect x="88" y="135" width="4" height="6" />
+                                    <rect x="97" y="135" width="4" height="6" />
+                                    <rect x="106" y="135" width="4" height="6" />
+                                    <rect x="115" y="135" width="4" height="6" />
+                                    <rect x="128" y="135" width="4" height="6" />
+                                    <rect x="137" y="135" width="4" height="6" />
+                                    <rect x="146" y="135" width="4" height="6" />
+                                    <rect x="155" y="135" width="4" height="6" />
+                                    <rect x="164" y="135" width="4" height="6" />
+                                    <rect x="173" y="135" width="4" height="6" />
+                                </g>
+                                <!-- Reset Button -->
+                                <rect x="36" y="28" width="16" height="14" rx="3" fill="#e2e8f0" stroke="#11181c"
+                                    stroke-width="2" />
+                                <circle cx="44" cy="35" r="4" fill="#ff542e" />
+                                <!-- Crystal Oscillator -->
+                                <rect x="64" y="84" width="22" height="10" rx="5" fill="url(#metalSilv)"
+                                    stroke="#11181c" stroke-width="2" />
+                                <!-- ATmega328P DIP IC -->
+                                <rect x="96" y="80" width="90" height="32" rx="4" fill="#18202c" stroke="#11181c"
+                                    stroke-width="3" />
+                                <path d="M96 91 A5 5 0 0 1 96 101" fill="#334155" />
+                                <text x="141" y="100" text-anchor="middle" fill="#94a3b8" font-size="8.5"
+                                    font-family="JetBrains Mono">ATMEGA328P</text>
+                                <!-- SMD LEDs -->
+                                <circle class="ard-pwr" cx="176" cy="60" r="4.5" fill="#1e293b" stroke="#11181c"
+                                    stroke-width="1.5" />
+                                <circle class="ard-tx" cx="98" cy="58" r="4" fill="#1e293b" stroke="#11181c"
+                                    stroke-width="1.5" />
+                                <circle class="ard-rx" cx="110" cy="58" r="4" fill="#1e293b" stroke="#11181c"
+                                    stroke-width="1.5" />
+                                <!-- Active Glow Halos -->
+                                <g class="fx">
+                                    <circle class="glow-pwr" cx="176" cy="60" r="10" fill="#22c55e" opacity="0.55" />
+                                    <circle cx="176" cy="60" r="4.5" fill="#86efac" />
+                                    <circle class="blink-tx" cx="98" cy="58" r="5" fill="#ffc533" />
+                                    <circle class="blink-rx" cx="110" cy="58" r="5" fill="#ff542e" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="part-meta">
+                            <strong>Arduino Uno R3</strong>
+                            <span>Otak mikrokontroler yang memproses sensor &amp; logika kontrol.</span>
+                        </div>
+                    </button>
+
+                    <!-- 2. ULTRASONIC HC-SR04 -->
+                    <button type="button" class="part tilt-card reveal" aria-pressed="false"
+                        data-name="Ultrasonik HC-SR04" data-log="[PING] HC-SR04 echo=1445us dist=24.8cm"
+                        data-say="HC-SR04 memancarkan gelombang ultrasonik 40kHz untuk mengukur jarak!">
+                        <span class="part-badge">SONAR &bull; 40kHz</span>
+                        <div class="part-stage">
+                            <svg class="hw-svg hw-sonar" viewBox="0 0 240 170" aria-hidden="true">
+                                <!-- Animated Sonar Waves -->
+                                <g class="fx sonar-waves" fill="none" stroke-linecap="round">
+                                    <path class="sw sw-1" d="M84 42 Q120 18 156 42" stroke="#c8ff2e" stroke-width="4" />
+                                    <path class="sw sw-2" d="M68 28 Q120 -6 172 28" stroke="#22d3ee"
+                                        stroke-width="3.5" />
+                                    <path class="sw sw-3" d="M54 16 Q120 -26 186 16" stroke="#ffc533"
+                                        stroke-width="3" />
+                                </g>
+                                <!-- PCB -->
+                                <rect x="26" y="48" width="188" height="84" rx="12" fill="url(#pcbBlue)"
+                                    stroke="#11181c" stroke-width="3.5" />
+                                <!-- Mounting Holes -->
+                                <circle cx="36" cy="58" r="4.5" fill="#f6f4ee" stroke="#fbbf24" stroke-width="2" />
+                                <circle cx="204" cy="58" r="4.5" fill="#f6f4ee" stroke="#fbbf24" stroke-width="2" />
+                                <circle cx="36" cy="122" r="4.5" fill="#f6f4ee" stroke="#fbbf24" stroke-width="2" />
+                                <circle cx="204" cy="122" r="4.5" fill="#f6f4ee" stroke="#fbbf24" stroke-width="2" />
+                                <!-- Crystal -->
+                                <rect x="106" y="55" width="28" height="10" rx="5" fill="url(#metalSilv)"
+                                    stroke="#11181c" stroke-width="2" />
+                                <!-- Left Transducer -->
+                                <circle cx="72" cy="90" r="31" fill="url(#metalSilv)" stroke="#11181c"
+                                    stroke-width="3.5" />
+                                <circle cx="72" cy="90" r="22" fill="#1e293b" stroke="#64748b" stroke-width="2.5" />
+                                <circle cx="72" cy="90" r="11" fill="#475569" />
+                                <circle cx="72" cy="90" r="4" fill="#94a3b8" />
+                                <!-- Right Transducer -->
+                                <circle cx="168" cy="90" r="31" fill="url(#metalSilv)" stroke="#11181c"
+                                    stroke-width="3.5" />
+                                <circle cx="168" cy="90" r="22" fill="#1e293b" stroke="#64748b" stroke-width="2.5" />
+                                <circle cx="168" cy="90" r="11" fill="#475569" />
+                                <circle cx="168" cy="90" r="4" fill="#94a3b8" />
+                                <!-- 4 Header Pins -->
+                                <g stroke="#fbbf24" stroke-width="4.5" stroke-linecap="round">
+                                    <line x1="99" y1="132" x2="99" y2="158" />
+                                    <line x1="113" y1="132" x2="113" y2="158" />
+                                    <line x1="127" y1="132" x2="127" y2="158" />
+                                    <line x1="141" y1="132" x2="141" y2="158" />
+                                </g>
+                                <!-- Distance HUD -->
+                                <g class="fx">
+                                    <rect x="86" y="103" width="68" height="22" rx="11" fill="#11181c" stroke="#c8ff2e"
+                                        stroke-width="2" />
+                                    <text x="120" y="118" text-anchor="middle" fill="#c8ff2e" font-size="11"
+                                        font-weight="700" font-family="JetBrains Mono">24.8 cm</text>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="part-meta">
+                            <strong>Ultrasonik HC-SR04</strong>
+                            <span>Mengukur jarak objek presisi lewat pantulan gelombang suara.</span>
+                        </div>
+                    </button>
+
+                    <!-- 3. DHT22 SENSOR -->
+                    <button type="button" class="part tilt-card reveal" aria-pressed="false" data-name="Sensor DHT22"
+                        data-log="[ENV] DHT22 temp=28.4C hum=64.0%RH"
+                        data-say="DHT22 membaca suhu 28.4°C dan kelembapan udara 64% secara presisi.">
+                        <span class="part-badge">ENV &bull; DIGITAL</span>
+                        <div class="part-stage">
+                            <svg class="hw-svg hw-dht" viewBox="0 0 240 170" aria-hidden="true">
+                                <!-- Mounting Tab -->
+                                <path d="M98 16 H142 Q148 16 148 22 V36 H92 V22 Q92 16 98 16 Z" fill="#e2e8f0"
+                                    stroke="#11181c" stroke-width="3" />
+                                <circle cx="120" cy="25" r="5" fill="#2b4eff" stroke="#11181c" stroke-width="2" />
+                                <!-- Main Housing -->
+                                <rect x="74" y="34" width="92" height="96" rx="12" fill="#ffffff" stroke="#11181c"
+                                    stroke-width="3.5" />
+                                <rect x="86" y="46" width="68" height="72" rx="6" fill="#f1f5f9" stroke="#cbd5e1"
+                                    stroke-width="2" />
+                                <!-- Vent Grille Matrix -->
+                                <g fill="#94a3b8">
+                                    <rect x="94" y="54" width="12" height="10" rx="2" />
+                                    <rect x="114" y="54" width="12" height="10" rx="2" />
+                                    <rect x="134" y="54" width="12" height="10" rx="2" />
+                                    <rect x="94" y="70" width="12" height="10" rx="2" />
+                                    <rect x="114" y="70" width="12" height="10" rx="2" />
+                                    <rect x="134" y="70" width="12" height="10" rx="2" />
+                                    <rect x="94" y="86" width="12" height="10" rx="2" />
+                                    <rect x="114" y="86" width="12" height="10" rx="2" />
+                                    <rect x="134" y="86" width="12" height="10" rx="2" />
+                                    <rect x="94" y="102" width="12" height="10" rx="2" />
+                                    <rect x="114" y="102" width="12" height="10" rx="2" />
+                                    <rect x="134" y="102" width="12" height="10" rx="2" />
+                                </g>
+                                <!-- 4 Legs -->
+                                <g stroke="#cbd5e1" stroke-width="4.5" stroke-linecap="round">
+                                    <line x1="96" y1="130" x2="96" y2="158" />
+                                    <line x1="112" y1="130" x2="112" y2="158" />
+                                    <line x1="128" y1="130" x2="128" y2="158" />
+                                    <line x1="144" y1="130" x2="144" y2="158" />
+                                </g>
+                                <!-- Live Floating Temp & Humidity Badges -->
+                                <g class="fx dht-hud">
+                                    <rect x="150" y="32" width="76" height="28" rx="14" fill="#ff542e" stroke="#11181c"
+                                        stroke-width="2.5" />
+                                    <text x="188" y="50" text-anchor="middle" fill="#ffffff" font-size="12"
+                                        font-weight="700" font-family="JetBrains Mono">28.4°C</text>
+                                    <rect x="14" y="88" width="72" height="26" rx="13" fill="#22d3ee" stroke="#11181c"
+                                        stroke-width="2.5" />
+                                    <text x="50" y="105" text-anchor="middle" fill="#11181c" font-size="11.5"
+                                        font-weight="700" font-family="JetBrains Mono">64% RH</text>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="part-meta">
+                            <strong>Sensor DHT22</strong>
+                            <span>Memantau temperatur dan kelembapan udara secara real-time.</span>
+                        </div>
+                    </button>
+
+                    <!-- 4. RGB LED MODULE -->
+                    <button type="button" class="part tilt-card reveal" aria-pressed="false" data-name="Modul LED RGB"
+                        data-log="[GPIO] LED_PWM R=255 G=46 B=136 STATE=ON"
+                        data-say="LED RGB menyala! Arus PWM mengatur spektrum warna dengan halus.">
+                        <span class="part-badge">OPTIC &bull; PWM</span>
+                        <div class="part-stage">
+                            <svg class="hw-svg hw-led" viewBox="0 0 240 170" aria-hidden="true">
+                                <!-- Active Glow Halo -->
+                                <circle class="fx led-glow-ring" cx="120" cy="68" r="64" fill="url(#ledHalo)" />
+                                <!-- Metallic Leads -->
+                                <line x1="102" y1="114" x2="102" y2="158" stroke="url(#metalSilv)" stroke-width="6"
+                                    stroke-linecap="round" />
+                                <line x1="138" y1="114" x2="138" y2="146" stroke="url(#metalSilv)" stroke-width="6"
+                                    stroke-linecap="round" />
+                                <!-- LED Glass Dome -->
+                                <path class="led-dome" d="M84 106 V68 A36 36 0 0 1 156 68 V106 Z" fill="url(#ledGlass)"
+                                    stroke="#11181c" stroke-width="3.5" />
+                                <!-- Internal Anode/Cathode Cup -->
+                                <path d="M104 106 V78 L114 72 V106 M136 106 V78 L126 72 V106" fill="none"
+                                    stroke="#ffffff" stroke-width="3" opacity="0.55" />
+                                <!-- Specular Reflection -->
+                                <path d="M98 54 A24 24 0 0 1 114 42" fill="none" stroke="#ffffff" stroke-width="4.5"
+                                    stroke-linecap="round" opacity="0.75" />
+                                <!-- Flange Collar -->
+                                <rect x="74" y="102" width="92" height="14" rx="5" fill="#be123c" stroke="#11181c"
+                                    stroke-width="3.5" />
+                                <!-- Active Rays -->
+                                <g class="fx led-rays" stroke="#ffe047" stroke-width="3.5" stroke-linecap="round">
+                                    <line x1="120" y1="12" x2="120" y2="22" />
+                                    <line x1="68" y1="30" x2="76" y2="38" />
+                                    <line x1="172" y1="30" x2="164" y2="38" />
+                                    <line x1="54" y1="68" x2="66" y2="68" />
+                                    <line x1="186" y1="68" x2="174" y2="68" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="part-meta">
+                            <strong>LED Indikator RGB</strong>
+                            <span>Visualisasi status sistem lewat modulasi arus PWM.</span>
+                        </div>
+                    </button>
+
+                    <!-- 5. MOTOR SERVO -->
+                    <button type="button" class="part tilt-card reveal" aria-pressed="false"
+                        data-name="Motor Servo SG90" data-log="[PWM] SERVO_CH1 pulse=1500us sweep=0..180deg"
+                        data-say="Motor Servo berputar presisi mengikuti lebar pulsa PWM!">
+                        <span class="part-badge">ACTUATOR &bull; 180°</span>
+                        <div class="part-stage">
+                            <svg class="hw-svg hw-servo" viewBox="0 0 240 170" aria-hidden="true">
+                                <!-- Braided PWM Cable -->
+                                <path d="M180 124 Q206 124 218 144" fill="none" stroke="#ff542e" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <path d="M180 130 Q204 130 214 150" fill="none" stroke="#ffc533" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <path d="M180 136 Q200 136 210 156" fill="none" stroke="#78350f" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <!-- Servo Body -->
+                                <rect x="48" y="68" width="134" height="78" rx="10" fill="url(#servoBody)"
+                                    stroke="#11181c" stroke-width="3.5" />
+                                <!-- Mounting Flanges -->
+                                <rect x="28" y="84" width="174" height="14" rx="4" fill="#1d4ed8" stroke="#11181c"
+                                    stroke-width="3" />
+                                <circle cx="38" cy="91" r="3" fill="#f6f4ee" />
+                                <circle cx="192" cy="91" r="3" fill="#f6f4ee" />
+                                <!-- Internal Gear Housing -->
+                                <rect x="64" y="54" width="60" height="16" rx="5" fill="#1e40af" stroke="#11181c"
+                                    stroke-width="3" />
+                                <circle cx="94" cy="58" r="24" fill="#2563eb" stroke="#11181c" stroke-width="3.5" />
+                                <!-- Label on body -->
+                                <rect x="116" y="106" width="54" height="24" rx="4" fill="#0f172a" opacity="0.45" />
+                                <text x="143" y="122" text-anchor="middle" fill="#e0f2fe" font-size="10"
+                                    font-weight="700" font-family="JetBrains Mono">SG90</text>
+                                <!-- Animated Angle Arc -->
+                                <path class="fx" d="M58 26 A48 48 0 0 1 136 26" fill="none" stroke="#c8ff2e"
+                                    stroke-width="3" stroke-dasharray="5 5" />
+                                <!-- Rotating Servo Horn -->
+                                <g class="servo-horn">
+                                    <path d="M84 48 H172 A10 10 0 0 1 172 68 H84 A10 10 0 0 1 84 48 Z" fill="#ffffff"
+                                        stroke="#11181c" stroke-width="3.5" />
+                                    <circle cx="94" cy="58" r="6" fill="#ff542e" stroke="#11181c" stroke-width="2" />
+                                    <circle cx="122" cy="58" r="3" fill="#94a3b8" />
+                                    <circle cx="138" cy="58" r="3" fill="#94a3b8" />
+                                    <circle cx="154" cy="58" r="3" fill="#94a3b8" />
+                                    <circle cx="168" cy="58" r="3" fill="#94a3b8" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="part-meta">
+                            <strong>Motor Servo SG90</strong>
+                            <span>Aktuator sudut presisi untuk lengan robot &amp; mekanisme gerak.</span>
+                        </div>
+                    </button>
+
+                    <!-- 6. OLED DISPLAY -->
+                    <button type="button" class="part tilt-card reveal" aria-pressed="false"
+                        data-name="Layar OLED 0.96&quot;" data-log="[I2C] SSD1306 addr=0x3C render=60fps OK"
+                        data-say="Layar OLED 0.96 inci menyala! Menampilkan grafik sinyal I2C real-time.">
+                        <span class="part-badge">I2C &bull; 128×64</span>
+                        <div class="part-stage">
+                            <svg class="hw-svg hw-oled" viewBox="0 0 240 170" aria-hidden="true">
+                                <!-- Dark PCB -->
+                                <rect x="30" y="20" width="180" height="130" rx="12" fill="#1e293b" stroke="#11181c"
+                                    stroke-width="3.5" />
+                                <!-- Corner Brass Holes -->
+                                <circle cx="42" cy="32" r="5" fill="#f6f4ee" stroke="#fbbf24" stroke-width="2.5" />
+                                <circle cx="198" cy="32" r="5" fill="#f6f4ee" stroke="#fbbf24" stroke-width="2.5" />
+                                <circle cx="42" cy="138" r="5" fill="#f6f4ee" stroke="#fbbf24" stroke-width="2.5" />
+                                <circle cx="198" cy="138" r="5" fill="#f6f4ee" stroke="#fbbf24" stroke-width="2.5" />
+                                <!-- 4 I2C Pins -->
+                                <g fill="#fbbf24" stroke="#11181c" stroke-width="1.5">
+                                    <circle cx="96" cy="30" r="4.5" />
+                                    <circle cx="112" cy="30" r="4.5" />
+                                    <circle cx="128" cy="30" r="4.5" />
+                                    <circle cx="144" cy="30" r="4.5" />
+                                </g>
+                                <!-- Glass Screen Bezel -->
+                                <rect x="44" y="44" width="152" height="90" rx="6" fill="#030712" stroke="#475569"
+                                    stroke-width="2.5" />
+                                <!-- Active OLED Graphics -->
+                                <g class="fx oled-screen">
+                                    <!-- Top Yellow Zone -->
+                                    <text x="54" y="61" fill="#ffc533" font-size="10.5" font-weight="700"
+                                        font-family="JetBrains Mono">AFRA.LAB 99%</text>
+                                    <line x1="50" y1="67" x2="190" y2="67" stroke="#1e293b" stroke-width="1.5" />
+                                    <!-- Cyan Oscilloscope Waveform -->
+                                    <path class="oled-wave"
+                                        d="M52 100 Q64 76 76 100 T100 100 T124 100 T148 100 T172 100 T188 100"
+                                        fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" />
+                                    <text x="54" y="124" fill="#22d3ee" font-size="9.5"
+                                        font-family="JetBrains Mono">I2C:0x3C ONLINE</text>
+                                </g>
+                                <!-- Subtle Screen Glare -->
+                                <polygon points="48,48 94,48 64,130 48,130" fill="#ffffff" opacity="0.06" />
+                            </svg>
+                        </div>
+                        <div class="part-meta">
+                            <strong>Layar OLED 0.96"</strong>
+                            <span>Tampilan grafik &amp; telemetri super tajam berbasis protokol I2C.</span>
+                        </div>
+                    </button>
+                </div>
+
+                <!-- LIVE SERIAL MONITOR -->
+                <div class="serial reveal">
+                    <div class="serial-head">
+                        <div class="serial-title">
+                            <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <b>Serial Monitor</b>
+                            <span class="baud-pill">115200 baud</span>
+                        </div>
+                        <button type="button" id="clearSerial" class="serial-clear">Clear</button>
+                    </div>
+                    <ol id="serial" aria-live="polite">
+                        <li class="log-sys">&gt; [BOOT] Siap menerima perintah. Klik salah satu komponen di atas...</li>
+                    </ol>
                 </div>
             </div>
         </section>
 
         <!-- WORK / PROJECTS -->
-        <section class="section" id="work">
-            <div class="section-header reveal">
-                <span class="section-tag">02 // Work</span>
-                <h2 class="section-title">Selected Projects</h2>
-            </div>
-            <div class="projects-carousel-wrapper" id="projectsCarouselWrapper">
-                <div class="projects-loading" id="projectsLoading">
-                    <div class="spinner"></div>
-                    <span>Fetching from GitHub...</span>
+        <section class="section section-band band-work" id="work">
+            <div class="section-inner">
+                <div class="section-header reveal">
+                    <span class="section-pill pill-coral">04 / Karya Pilihan</span>
+                    <h2 class="section-title">Proyek dari GitHub</h2>
+                    <p class="section-subtitle">Disinkronkan langsung dari repositori GitHub. Saring berdasarkan bahasa,
+                        cari kata kunci, atau urutkan.</p>
                 </div>
-                <div class="carousel-nav">
-                    <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Previous">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="m15 18-6-6 6-6" />
-                        </svg>
+
+                <div class="work reveal">
+                    <div class="work-tools">
+                        <div class="work-filters" id="workFilters" role="group" aria-label="Filter berdasarkan bahasa">
+                        </div>
+                        <div class="work-controls">
+                            <div class="search-wrap">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.3-4.3"></path>
+                                </svg>
+                                <input id="workSearch" type="search" placeholder="Cari repositori..."
+                                    aria-label="Cari repositori">
+                            </div>
+                            <select id="workSort" aria-label="Urutkan repositori">
+                                <option value="stars">Bintang Terbanyak</option>
+                                <option value="updated">Terbaru Diperbarui</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="work-grid" id="workGrid">
+                        <p class="work-note">Memuat repositori dari GitHub...</p>
+                    </div>
+
+                    <button class="work-more magnetic" id="workMore" type="button" hidden>
+                        <span>Tampilkan Lebih Banyak</span>
                     </button>
-                    <div class="carousel-track-container">
-                        <div class="carousel-track" id="carouselTrack"></div>
-                    </div>
-                    <button class="carousel-btn carousel-next" id="carouselNext" aria-label="Next">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="m9 18 6-6-6-6" />
-                        </svg>
-                    </button>
-                </div>
-                <div class="carousel-dots" id="carouselDots"></div>
-                <p class="carousel-counter" id="carouselCounter"></p>
-            </div>
-
-            <!-- GitHub Activity -->
-            <div class="github-activity reveal">
-                <div class="github-header">
-                    <i class="devicon-github-original" style="font-size: 2rem;"></i>
-                    <h3>My Open Source Journey</h3>
                 </div>
 
-                <div class="github-stats">
-                    <div class="github-stat-card">
-                        <span class="github-stat-num" id="github-repos">--</span>
-                        <span class="github-stat-label">Public Repos</span>
+                <!-- GitHub Activity -->
+                <div class="github-activity reveal">
+                    <div class="github-header">
+                        <div class="github-title-group">
+                            <i class="devicon-github-original" aria-hidden="true"></i>
+                            <div>
+                                <h3>Aktivitas Open Source</h3>
+                                <p class="github-handle">@afrafdhma</p>
+                            </div>
+                        </div>
+                        <a href="https://github.com/afrafdhma" target="_blank" rel="noopener"
+                            class="github-profile-link magnetic">
+                            <span>Lihat Profil</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17 17 7"></path>
+                                <path d="M7 7h10v10"></path>
+                            </svg>
+                        </a>
                     </div>
-                    <div class="github-stat-card">
-                        <span class="github-stat-num" id="github-followers">--</span>
-                        <span class="github-stat-label">Followers</span>
-                    </div>
-                </div>
 
-                <div class="github-chart-container">
-                    <!-- Cyan themed contribution chart -->
-                    <img src="https://ghchart.rshah.org/00f2fe/Afra4509" alt="Afra4509's Github Contributions" />
+                    <div class="github-stats">
+                        <div class="github-stat-card tilt-card">
+                            <span class="github-stat-num" id="github-repos">--</span>
+                            <span class="github-stat-label">Public Repos</span>
+                        </div>
+                        <div class="github-stat-card tilt-card">
+                            <span class="github-stat-num" id="github-followers">--</span>
+                            <span class="github-stat-label">Followers</span>
+                        </div>
+                        <div class="github-stat-card tilt-card">
+                            <span class="github-stat-num" id="github-stars">--</span>
+                            <span class="github-stat-label">Total Stars</span>
+                        </div>
+                    </div>
+
+                    <div class="heat-box">
+                        <p class="heat-info" id="heatInfo">Memuat grafik kontribusi...</p>
+                        <div class="heat-scroll">
+                            <div class="heat" id="heat"></div>
+                        </div>
+                    </div>
+
+                    <div class="lang-box">
+                        <div class="lang-bar" id="langBar"></div>
+                        <div class="lang-legend" id="langLegend"></div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- TECH STACK (MARQUEE) -->
-        <section class="section section-stack" id="stack">
-            <div class="section-header reveal">
-                <span class="section-tag">03 // Stack</span>
-                <h2 class="section-title">Technologies I love</h2>
-            </div>
-
-            <div class="marquee-container reveal">
-                <div class="marquee-track">
-                    <!-- Original Set -->
-                    <div class="stack-item"><i class="devicon-python-plain"></i>Python</div>
-                    <div class="stack-item"><i class="devicon-cplusplus-plain"></i>C++</div>
-                    <div class="stack-item"><i class="devicon-javascript-plain"></i>JavaScript</div>
-                    <div class="stack-item"><i class="devicon-typescript-plain"></i>TypeScript</div>
-                    <div class="stack-item"><i class="devicon-html5-plain"></i>HTML</div>
-                    <div class="stack-item"><i class="devicon-css3-plain"></i>CSS</div>
-                    <div class="stack-item"><i class="devicon-r-original"></i>R</div>
-                    <div class="stack-item"><i class="devicon-arduino-plain"></i>Arduino</div>
-                    <div class="stack-item"><i class="devicon-tensorflow-original"></i>TensorFlow</div>
-                    <div class="stack-item"><i class="devicon-react-original"></i>React</div>
-                    <div class="stack-item"><i class="devicon-git-plain"></i>Git</div>
-                    <div class="stack-item"><i class="devicon-vscode-plain"></i>VS Code</div>
-
-                    <!-- Duplicated Set for infinite scroll -->
-                    <div class="stack-item"><i class="devicon-python-plain"></i>Python</div>
-                    <div class="stack-item"><i class="devicon-cplusplus-plain"></i>C++</div>
-                    <div class="stack-item"><i class="devicon-javascript-plain"></i>JavaScript</div>
-                    <div class="stack-item"><i class="devicon-typescript-plain"></i>TypeScript</div>
-                    <div class="stack-item"><i class="devicon-html5-plain"></i>HTML</div>
-                    <div class="stack-item"><i class="devicon-css3-plain"></i>CSS</div>
-                    <div class="stack-item"><i class="devicon-r-original"></i>R</div>
-                    <div class="stack-item"><i class="devicon-arduino-plain"></i>Arduino</div>
-                    <div class="stack-item"><i class="devicon-tensorflow-original"></i>TensorFlow</div>
-                    <div class="stack-item"><i class="devicon-react-original"></i>React</div>
-                    <div class="stack-item"><i class="devicon-git-plain"></i>Git</div>
-                    <div class="stack-item"><i class="devicon-vscode-plain"></i>VS Code</div>
+        <!-- TECH STACK -->
+        <section class="section section-band band-stack" id="stack">
+            <div class="section-inner">
+                <div class="section-header reveal">
+                    <span class="section-pill pill-magenta">05 / Ekosistem</span>
+                    <h2 class="section-title">Teknologi yang saya pakai</h2>
                 </div>
             </div>
-            <div class="marquee-container marquee-reverse reveal">
-                <div class="marquee-track">
-                    <!-- Original Set -->
-                    <div class="stack-item"><i class="devicon-tailwindcss-original"></i>Tailwind</div>
-                    <div class="stack-item"><i class="devicon-nodejs-plain"></i>Node.js</div>
-                    <div class="stack-item"><i class="devicon-figma-plain"></i>Figma</div>
-                    <div class="stack-item"><i class="devicon-mysql-plain"></i>MySQL</div>
-                    <div class="stack-item"><i class="devicon-pandas-plain"></i>Pandas</div>
-                    <div class="stack-item"><i class="devicon-numpy-original"></i>NumPy</div>
-                    <div class="stack-item"><i class="devicon-github-original"></i>GitHub</div>
-                    <div class="stack-item"><i class="devicon-c-plain"></i>C</div>
-                    <div class="stack-item"><i class="devicon-bash-plain"></i>Bash</div>
-                    <div class="stack-item"><i class="devicon-linux-plain"></i>Linux</div>
 
-                    <!-- Duplicated Set for infinite scroll -->
-                    <div class="stack-item"><i class="devicon-tailwindcss-original"></i>Tailwind</div>
-                    <div class="stack-item"><i class="devicon-nodejs-plain"></i>Node.js</div>
-                    <div class="stack-item"><i class="devicon-figma-plain"></i>Figma</div>
-                    <div class="stack-item"><i class="devicon-mysql-plain"></i>MySQL</div>
-                    <div class="stack-item"><i class="devicon-pandas-plain"></i>Pandas</div>
-                    <div class="stack-item"><i class="devicon-numpy-original"></i>NumPy</div>
-                    <div class="stack-item"><i class="devicon-github-original"></i>GitHub</div>
-                    <div class="stack-item"><i class="devicon-c-plain"></i>C</div>
-                    <div class="stack-item"><i class="devicon-bash-plain"></i>Bash</div>
-                    <div class="stack-item"><i class="devicon-linux-plain"></i>Linux</div>
+            <div class="marquee-shell reveal">
+                <div class="marquee-container">
+                    <div class="marquee-track">
+                        <div class="stack-item"><i class="devicon-python-plain"></i>Python</div>
+                        <div class="stack-item"><i class="devicon-cplusplus-plain"></i>C++</div>
+                        <div class="stack-item"><i class="devicon-javascript-plain"></i>JavaScript</div>
+                        <div class="stack-item"><i class="devicon-typescript-plain"></i>TypeScript</div>
+                        <div class="stack-item"><i class="devicon-html5-plain"></i>HTML5</div>
+                        <div class="stack-item"><i class="devicon-css3-plain"></i>CSS3</div>
+                        <div class="stack-item"><i class="devicon-r-original"></i>R</div>
+                        <div class="stack-item"><i class="devicon-arduino-plain"></i>Arduino</div>
+                        <div class="stack-item"><i class="devicon-tensorflow-original"></i>TensorFlow</div>
+                        <div class="stack-item"><i class="devicon-react-original"></i>React</div>
+                        <div class="stack-item"><i class="devicon-git-plain"></i>Git</div>
+                        <div class="stack-item"><i class="devicon-vscode-plain"></i>VS Code</div>
+
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-python-plain"></i>Python</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-cplusplus-plain"></i>C++</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-javascript-plain"></i>JavaScript
+                        </div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-typescript-plain"></i>TypeScript
+                        </div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-html5-plain"></i>HTML5</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-css3-plain"></i>CSS3</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-r-original"></i>R</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-arduino-plain"></i>Arduino</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-tensorflow-original"></i>TensorFlow
+                        </div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-react-original"></i>React</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-git-plain"></i>Git</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-vscode-plain"></i>VS Code</div>
+                    </div>
+                </div>
+
+                <div class="marquee-container marquee-reverse">
+                    <div class="marquee-track">
+                        <div class="stack-item"><i class="devicon-tailwindcss-original"></i>Tailwind</div>
+                        <div class="stack-item"><i class="devicon-nodejs-plain"></i>Node.js</div>
+                        <div class="stack-item"><i class="devicon-figma-plain"></i>Figma</div>
+                        <div class="stack-item"><i class="devicon-mysql-plain"></i>MySQL</div>
+                        <div class="stack-item"><i class="devicon-pandas-plain"></i>Pandas</div>
+                        <div class="stack-item"><i class="devicon-numpy-original"></i>NumPy</div>
+                        <div class="stack-item"><i class="devicon-github-original"></i>GitHub</div>
+                        <div class="stack-item"><i class="devicon-c-plain"></i>C</div>
+                        <div class="stack-item"><i class="devicon-bash-plain"></i>Bash</div>
+                        <div class="stack-item"><i class="devicon-linux-plain"></i>Linux</div>
+
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-tailwindcss-original"></i>Tailwind
+                        </div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-nodejs-plain"></i>Node.js</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-figma-plain"></i>Figma</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-mysql-plain"></i>MySQL</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-pandas-plain"></i>Pandas</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-numpy-original"></i>NumPy</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-github-original"></i>GitHub</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-c-plain"></i>C</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-bash-plain"></i>Bash</div>
+                        <div class="stack-item" aria-hidden="true"><i class="devicon-linux-plain"></i>Linux</div>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- CONTACT -->
-        <section class="section" id="contact">
-            <div class="contact-container reveal">
-                <div class="section-header" style="margin-bottom: 2rem;">
-                    <span class="section-tag">04 // Contact</span>
-                    <h2 class="section-title">Let's build something awesome.</h2>
-                </div>
+        <section class="section section-band band-contact" id="contact">
+            <div class="section-inner">
+                <div class="contact-container reveal">
+                    <div class="section-header contact-header">
+                        <span class="section-pill pill-mint">06 / Kontak</span>
+                        <h2 class="section-title">Ayo bangun sesuatu yang keren bareng.</h2>
+                        <button type="button" class="copy-email magnetic" id="copyEmail"
+                            data-email="afrafadmadinata@gmail.com">
+                            <span>afrafadmadinata@gmail.com</span>
+                            <svg class="copy-icon" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                            </svg>
+                        </button>
+                    </div>
 
-                <form id="contactForm" class="contact-form" autocomplete="off">
-                    <div class="form-duo">
-                        <div class="form-field">
-                            <label for="cf-name">Name</label>
-                            <input type="text" id="cf-name" name="name" placeholder="John Doe" required>
+                    <form id="contactForm" class="contact-form" autocomplete="off">
+                        <div class="form-duo">
+                            <div class="form-field">
+                                <label for="cf-name">Nama</label>
+                                <input type="text" id="cf-name" name="name" placeholder="Nama kamu" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="cf-email">Email</label>
+                                <input type="email" id="cf-email" name="email" placeholder="kamu@email.com" required>
+                            </div>
                         </div>
                         <div class="form-field">
-                            <label for="cf-email">Email</label>
-                            <input type="email" id="cf-email" name="email" placeholder="john@example.com" required>
+                            <label for="cf-subject">Subjek</label>
+                            <input type="text" id="cf-subject" name="title"
+                                placeholder="Diskusi proyek atau kolaborasi">
                         </div>
-                    </div>
-                    <div class="form-field">
-                        <label for="cf-subject">Subject</label>
-                        <input type="text" id="cf-subject" name="title" placeholder="Project Inquiry">
-                    </div>
-                    <div class="form-field">
-                        <label for="cf-message">Message</label>
-                        <textarea id="cf-message" name="message" rows="4" placeholder="Tell me about your idea..."
-                            required></textarea>
-                    </div>
+                        <div class="form-field">
+                            <label for="cf-message">Pesan</label>
+                            <textarea id="cf-message" name="message" rows="4"
+                                placeholder="Ceritakan ide atau sistem yang ingin kamu bangun..." required></textarea>
+                        </div>
 
-                    <div id="formFeedback" class="form-feedback" role="status"></div>
+                        <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
 
-                    <button type="submit" class="btn-submit" id="submitBtn">
-                        <span>Send Message</span>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M5 12h14" />
-                            <path d="m12 5 7 7-7 7" />
-                        </svg>
-                    </button>
-                </form>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-submit magnetic" id="submitBtn">
+                                <span>Kirim Pesan</span>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14"></path>
+                                    <path d="m12 5 7 7-7 7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
 
-                <!-- Social Icons -->
-                <div class="social-links">
-                    <a href="https://github.com/Afra4509" target="_blank" class="social-link social-github"
-                        aria-label="GitHub">
-                        <i class="devicon-github-original"></i> GitHub
-                    </a>
-                    <a href="https://instagram.com/afrafdhma" target="_blank" class="social-link social-ig"
-                        aria-label="Instagram">
-                        <svg viewBox="0 0 24 24">
-                            <path
-                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
-                        </svg>
-                        Instagram
-                    </a>
-                    <a href="https://id.linkedin.com/in/afra-fadhma-dinata-58a371314" target="_blank"
-                        class="social-link social-linkedin" aria-label="LinkedIn">
-                        <svg viewBox="0 0 24 24">
-                            <path
-                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                        </svg>
-                        LinkedIn
-                    </a>
-                    <a href="mailto:afrafadmadinata@gmail.com" class="social-link social-email" aria-label="Email">
-                        <svg viewBox="0 0 24 24">
-                            <path
-                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-                        </svg>
-                        Email
-                    </a>
+                    <!-- Social Links -->
+                    <div class="social-links">
+                        <a href="https://github.com/afrafdhma" target="_blank" rel="noopener"
+                            class="social-link magnetic" aria-label="GitHub">
+                            <i class="devicon-github-original" aria-hidden="true"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://instagram.com/afrafdhma" target="_blank" rel="noopener"
+                            class="social-link magnetic" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://id.linkedin.com/in/afra-fadhma-dinata-58a371314" target="_blank" rel="noopener"
+                            class="social-link magnetic" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="mailto:afrafadmadinata@gmail.com" class="social-link magnetic" aria-label="Email">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                            <span>Email</span>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Footer -->
+        <!-- FOOTER -->
         <footer class="footer">
-            <p>© 2026 Afra Fadhma Dinata. Built with colors, logic, and caffeine.</p>
+            <div class="footer-inner">
+                <p>&copy; 2027 Afra Fadhma Dinata &mdash; Surabaya, Indonesia.</p>
+                <p class="footer-note">Tekan <kbd>Ctrl</kbd> + <kbd>K</kbd> untuk navigasi cepat.</p>
+            </div>
         </footer>
     </main>
 
+    <!-- COMMAND PALETTE -->
+    <div class="palette" id="palette" hidden role="dialog" aria-modal="true" aria-label="Navigasi cepat">
+        <div class="palette-box">
+            <div class="palette-input-wrap">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.3-4.3"></path>
+                </svg>
+                <input id="paletteInput" type="text" placeholder="Ketik perintah atau lompat ke bagian..."
+                    autocomplete="off">
+                <kbd>Esc</kbd>
+            </div>
+            <div class="palette-list" id="paletteList"></div>
+        </div>
+    </div>
+
+    <!-- BACK TO TOP WITH PROGRESS RING -->
+    <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas">
+        <svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true">
+            <circle class="ring-track" cx="24" cy="24" r="21"></circle>
+            <circle class="ring-fill" id="toTopRing" cx="24" cy="24" r="21"></circle>
+        </svg>
+        <svg class="to-top-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+        </svg>
+    </button>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-    <script src="script.js?v=31"></script>
+    <script src="script.js?v=52"></script>
 </body>
 
 </html>
